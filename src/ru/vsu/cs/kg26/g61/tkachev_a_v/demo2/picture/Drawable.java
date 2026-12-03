@@ -1,0 +1,8 @@
+package ru.vsu.cs.kg26.g61.tkachev_a_v.demo2.picture;
+
+import java.awt.Graphics2D;
+
+public interface Drawable {
+    void draw(Graphics2D g);
+    default void update() { }
+}
